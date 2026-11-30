@@ -1,12 +1,12 @@
 {
-  "version": "1.4.7",
+  "version": "1.4.9",
   "description": "Animated desktop buddy that shows your Claude usage",
   "homepage": "https://github.com/SebastianYauri/clawdy",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/SebastianYauri/clawdy/releases/download/v1.4.7/Clawdy-Setup.exe",
-      "hash": "5098ed92aff13d7f4a4b945d59acc9403b828beafbcd19476744f88e97d5bcd9"
+      "url": "https://github.com/SebastianYauri/clawdy/releases/download/v1.4.9/Clawdy-Setup.exe",
+      "hash": "181e008c6e8c8d8916c78e0a34fd61842cda6054d063032e72612c327ad8b908"
     }
   },
   "innosetup": true,
